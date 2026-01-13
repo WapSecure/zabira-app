@@ -1,6 +1,6 @@
 # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
-# dependencies
+# ==================== DEPENDENCIES ====================
 /node_modules
 /.pnp
 .pnp.*
@@ -9,33 +9,148 @@
 !.yarn/plugins
 !.yarn/releases
 !.yarn/versions
+/.pnpm-store
 
-# testing
-/coverage
-
-# next.js
+# ==================== NEXT.JS SPECIFIC ====================
 /.next/
 /out/
+.next/
+.next/*
+!/.next/cache/
+/.next/cache/**/*.zip
+/.next/cache/**/*.lock
+.next/static/chunks/**/*.js.map
+.next/static/chunks/**/*.js
+.next/static/**/*.map
 
-# production
+# ==================== BUILD OUTPUTS ====================
 /build
+/dist
+*.log
 
-# misc
+# ==================== ENVIRONMENT VARIABLES ====================
+.env*.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env
+.env.production
+.env.development
+
+# ==================== OPERATING SYSTEM FILES ====================
 .DS_Store
-*.pem
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*~
+*.lock
+*.pid
+*.seed
+*.pid.lock
 
-# debug
+# ==================== EDITOR/IDE ====================
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# JetBrains IDEs
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# ==================== TESTING ====================
+/coverage
+.nyc_output
+*.lcov
+
+# ==================== DEBUG ====================
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
+*.log
+logs/
+*.log.*
 
-# env files (can opt-in for committing if needed)
-.env*
+# ==================== MISCELLANEOUS ====================
+*.pem
+*.p12
+*.crt
+*.key
+*.csr
+*.cer
+*.der
+*.p7b
+*.p7c
+*.p8
+*.spc
+*.pvk
 
-# vercel
-.vercel
-
-# typescript
+# ==================== TYPESCRIPT ====================
 *.tsbuildinfo
 next-env.d.ts
+
+# ==================== VERCEL ====================
+.vercel
+.vercel/*
+
+# ==================== OS TEMPORARY FILES ====================
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+
+# ==================== PACKAGE MANAGER LOCK FILES ====================
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+shrinkwrap.yaml
+# Note: You might want to commit these depending on your team's policy
+# but they're often ignored in monorepos or when using specific package managers
+
+# ==================== GIT ====================
+.git-rewrite/
+
+# ==================== DOCKER ====================
+.dockerignore
+Dockerfile
+docker-compose*.yml
+
+# ==================== SECURITY ====================
+secrets.*
+*.secret
+*.private
+*.confidential
+
+# ==================== MACOS SPECIFIC ====================
+__MACOSX/
+
+# ==================== WINDOWS SPECIFIC ====================
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+
+# ==================== LINUX SPECIFIC ====================
+*~
+.fuse_hidden*
+.directory
+.Trash-*/
+.lock
+.nfs*
